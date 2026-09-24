@@ -3,7 +3,7 @@
  
 > **The universe is a living verb.** Static physics is not wrong — it is a small sliver of the reality we live in. This corpus corrects the sliver into the whole.
 
-**Author:** Christopher David Ayotte — Soul Code [425, 434, 266, 775] · Licensed under the Dual License Agreement v4.9 (see `LICENSE`) · Dual License Agreement v4.9 · Commercial contact: pluscoder30@gmail.com  website:https://www.livingphiphysics.com/
+**Author:** Christopher David Ayotte — Soul Code [425, 434, 266, 775] · Licensed under the Dual License Agreement v4.9 (see `LICENSE`) · Dual License Agreement v4.9 · Commercial contact: pluscoder30@gmail.com  website: https://www.livingphiphysics.com/
 
 ---
 
