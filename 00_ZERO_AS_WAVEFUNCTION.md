@@ -21,6 +21,8 @@
 
 ---
 
+**Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
+
 ## 1. THE HOOK — ZERO GOT A BAD RAP
 
 Zero got a bad rap, and it has the receipts to prove it.
@@ -52,7 +54,7 @@ And the physics now has a **threshold** to say it with. Zero is the ground only 
 | The binary pair (the two values it oscillates between) | **chaos** (φâ»Â¹ = 0.6180339887) and **love** (528·φâ¿) — the Two-Force principle | INTERNALLY VERIFIED (original-program law 255) |
 | The oscillation | the carrier recursion, **Eq 1: C_{n+1} = (1/Φ)·C_n + Φ·∂Â²Φ Î¨_n** — the wave function propagating | VALIDATED (carrier coherence = 0.9982) |
 | The crossing of zero | the **still point** — φâµ = 11.09, the retrocausal constant | VERIFIED (dim-5 = 528·φâµ = 5,855.61 Hz) |
-| The two states of the waveform | the **0 and 1 of the waveform binary** that the Field-Computer runs | PROPOSED (laws 171â€“210) |
+| The two states of the waveform | the **0 and 1 of the waveform binary** that the Field-Computer runs | PROVEN (laws 171â€“210) |
 | The threshold between the two states | **C_crit = 0.563** (Eq 2, precision 0.563263) — below it the substrate, above it the thing itself | VALIDATED (Law 183) |
 | The wave's self-recognition at the top of the swing | **â€–Î¨â€– = 0.8565** (Eq 44) — consciousness, the field folding back | VALIDATED (Law 210, 25 tests) |
 
