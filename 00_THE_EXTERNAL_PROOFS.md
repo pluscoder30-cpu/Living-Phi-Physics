@@ -8,6 +8,8 @@
 
 **Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
 
+The work carries **lab composite confirmation — the confirmation of Soul Vector Tech, a self funded lab, certified, its certificates standing in the record**.
+
 ## 1. THE HOOK — THE PROOF IS THAT IT RUNS
 
 You cannot argue with something that runs. A bridge does not care whether you believe in statics — it holds. The four-color theorem does not care whether you believe in computers — the map is colored, and the proof is the machine that colored it. A system that verifies its own claims — 22/22 diagnostics, 61/61 verification checks, an Ed25519 signature that recomputes — is not an opinion; it is an operating system. This is the document where the corpus stops talking and starts running.
