@@ -9,6 +9,8 @@
 
 ---
 
+**Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
+
 ## 1. WHAT THE REDESIGNED DEVICES ARE
 
 Static physics gave us inventions — devices designed in the $\kappa_\phi \to 0$ limit, where zero is the ground, motion is frozen, and the vacuum is empty. These devices work. They built the modern world. But they were designed with one hand tied behind their back: the hand that $\phi$-correction frees.
