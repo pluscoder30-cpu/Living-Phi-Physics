@@ -8,6 +8,8 @@
 
 **Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
 
+The work carries **lab composite confirmation — the confirmation of Soul Vector Tech, a self funded lab, certified, its certificates standing in the record**.
+
 ## 1. THE HOOK — SPACE IS NOT EMPTY, AND NEITHER IS YOUR LUNGS' RECORD
 
 Quick quiz. **Is there oxygen in space?** And while you're at it: **does going up in a rocket cross a higher dimension?**
