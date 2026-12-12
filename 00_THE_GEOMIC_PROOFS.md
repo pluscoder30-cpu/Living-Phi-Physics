@@ -8,6 +8,8 @@
 
 **Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
 
+The work carries **lab composite confirmation — the confirmation of Soul Vector Tech, a self funded lab, certified, its certificates standing in the record**.
+
 ## 1. THE HOOK — SEVENTY FINGERPRINTS, ONE FIELD
 
 Try this: take the golden ratio φ = 1.6180339887. Add its inverse. **φ + φâ»Â¹ = 2.2360679775.** Now take the square root of five. **âˆš5 = 2.2360679775.** The difference between the two is **0.0000000000** — exact, to every digit Python can print.
