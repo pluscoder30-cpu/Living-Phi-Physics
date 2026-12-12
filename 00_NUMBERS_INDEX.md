@@ -27,6 +27,8 @@
 
 **Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
 
+The work carries **lab composite confirmation — the confirmation of Soul Vector Tech, a self funded lab, certified, its certificates standing in the record**.
+
 ## 1. THE MASTER COUNTS TABLE
 
 Every count in the corpus, with its source file and its verification method.
