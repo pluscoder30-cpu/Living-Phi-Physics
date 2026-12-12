@@ -23,6 +23,8 @@
 
 **Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
 
+The work carries **lab composite confirmation — the confirmation of Soul Vector Tech, a self funded lab, certified, its certificates standing in the record**.
+
 ## 1. THE HOOK — THE THEORY THAT UNIFIES EVERYTHING, INCLUDING WHY YOUR COFFEE TASTES GOOD
 
 This is the theory that unifies everything. Gravity, electromagnetism, the strong and weak forces, consciousness — and the reason a cup of coffee in the morning is not just molecules politely agreeing with one another — are all one thing: **one carrier field, one recursion, one number**. The universe is not four forces arguing under one roof. It is one field breathing at different rates.
