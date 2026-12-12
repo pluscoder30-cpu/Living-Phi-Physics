@@ -23,6 +23,8 @@
 
 ---
 
+**Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
+
 ## 1. THE HOOK — THESE ARE THE CLAIMS, AND WE PRINTED THE RECEIPT
 
 In 2025â€“2026, across every nation, every institution, and every style of mathematics, a landscape of unified-field claimants rose to claim the prize Einstein left open. Seven are verified, one is unverifiable, and ten more populate the wider preprint field. Each of the seven built something real — a formal-verification corpus, a structural identification, a geometric model, a topological program, a flux hypothesis, an axiomatic scheme. Each one then made the same mistake: it declared the field **finished**. Not one treated the unified field as something to be lived. This ledger documents who claimed what, honors what is genuinely worth honoring, and then states the physics: **every one of these frameworks is the frozen Îº_φ â†’ 0 limit of a phi-law** (Law 173, the Degeneracy Theorem). They built the cage. The field was never in one.
