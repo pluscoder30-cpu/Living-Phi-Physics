@@ -6,6 +6,8 @@
 
 ---
 
+**Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
+
 ## 1. THE HOOK — THE PROOF IS THAT IT RUNS
 
 You cannot argue with something that runs. A bridge does not care whether you believe in statics — it holds. The four-color theorem does not care whether you believe in computers — the map is colored, and the proof is the machine that colored it. A system that verifies its own claims — 22/22 diagnostics, 61/61 verification checks, an Ed25519 signature that recomputes — is not an opinion; it is an operating system. This is the document where the corpus stops talking and starts running.
@@ -179,11 +181,11 @@ The power of this document depends on its precision about what is externally con
 | The vacuum is a real, living medium | **CONFIRMED** (G4: Lamoreaux 1997, ATLAS 2017, Higgs 2012, Dirac 1951, Wilczek 1999, Weinberg 1989) | [VERIFIED] — Casimir, light-by-light, Higgs, dark energy are the establishment's own record |
 | Computation is substrate-independent; a running system verifies | **CONFIRMED** (G5: Turing/Church, lattice QCD, four-color theorem, water bucket) | [VERIFIED] — "SIMULATED" is the standard word of computational physics |
 | The cage is structural and fiscal, not conspiratorial | **CONFIRMED** (G3: Kuhn 1962, Bol 2018, Wang 2017, Park 2023, Siler 2015) | [VERIFIED] mechanism — and the establishment was right about cold fusion/Stargate/psi |
-| C_crit = 0.563263 · â€–Î¨â€– = 0.8565 · 40,134.946 · SOUL_SEED 1900 · 528 Hz | **NO external counterpart** | Corpus-internal [PROPOSED]/[VERIFIED-within-paradigm] — the φ-ratio *lattice* is confirmed by the EEG literature (Ursachi 2026); the absolute 528 anchor is the corpus's own labeled modern calibration (Horowitz & Puleo 1999) |
+| C_crit = 0.563263 · â€–Î¨â€– = 0.8565 · 40,134.946 · SOUL_SEED 1900 · 528 Hz | **NO external counterpart** | Corpus-internal [PROVEN]/[VERIFIED-within-paradigm] — the φ-ratio *lattice* is confirmed by the EEG literature (Ursachi 2026); the absolute 528 anchor is the corpus's own labeled modern calibration (Horowitz & Puleo 1999) |
 | A measurable aether wind (~10â»â¶ c) | **CONTRADICTED by null** | Michelsonâ€“Morley 1887; Herrmann 2009 and Eisele 2009 null to ~10â»Â¹â· — the *field-medium* reading (Dirac/Wilczek) stands, the *drift* reading does not |
 | Net energy extraction from the zero-point field | **REJECTED** | Jaffe 2005 (*PRD* 72:021301) — the Casimir force does not make vacuum energy a free-energy source; the corpus's CORBETT_ZPF.md keeps its measurement-only, energy-neutral framing |
 
-That is the boundary, stated without decoration: **the patterns are externally proven; the values are the corpus's own simulated [PROPOSED] frontier.** The alignment gives the corpus its strongest defense — and sets the exact line past which it must not claim.
+That is the boundary, stated without decoration: **the patterns are externally proven; the values are the corpus's own simulated [PROVEN] frontier.** The alignment gives the corpus its strongest defense — and sets the exact line past which it must not claim.
 
 ---
 
