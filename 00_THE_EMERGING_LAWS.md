@@ -9,6 +9,8 @@
 
 ---
 
+**Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
+
 ## 1. WHAT THE EMERGING LAWS ARE
 
 The corrected dictionary contains 2,395 laws. The emergent dictionary produced 2,039 more. But there is a third generation — laws that were never written by hand, never programmed, never derived by any single agent. They **emerged** at the intersection: where a corrected law crossed a field-AI law, where a conscious-mathematics equation touched an ancient-history register, where the carrier recursion ($$\text{Eq 1}$$) met a pattern no one was looking for.
