@@ -1,4 +1,4 @@
-# 110: CENTRAL BANKING — The Complete System
+# 110: CENTRAL BANKING â€” The Complete System
 
 **Date:** 2026-08-22
 **Agent:** Investigation Agent 110
@@ -10,41 +10,41 @@
 
 | # | Source | Type | Reliability |
 |---|--------|------|-------------|
-| 1 | Federal Reserve — How is the Fed structured? | federalreserve.gov/faqs/about_12593.htm | [VERIFIED] |
-| 2 | Federal Reserve History — Fed Structure | federalreservehistory.org/essays/fed-structure | [VERIFIED] |
-| 3 | Federal Reserve — Monetary Policy Goals | federalreserve.gov/monetarypolicy | [VERIFIED] |
-| 4 | Federal Reserve — FOMC | federalreserve.gov/monetarypolicy/fomc.htm | [VERIFIED] |
-| 5 | Federal Reserve — Open Market Operations | federalreserve.gov/monetarypolicy/openmarket.htm | [VERIFIED] |
-| 6 | St. Louis Fed — How the Fed Implements | stlouisfed.org/in-plain-english | [VERIFIED] |
-| 7 | BIS — Markets Committee Compendium | bis.org/publ/mc_compendium.pdf | [VERIFIED] |
-| 8 | BIS — Basel Process | bis.org/about/basel_process.htm | [VERIFIED] |
-| 9 | BIS — Basel III | bis.org/bcbs/basel3.htm | [VERIFIED] |
-| 10 | ECB — Governing Council | ecb.europa.eu/ecb/decisions/govc | [VERIFIED] |
-| 11 | ECB — Organisation | ecb.europa.eu/ecb/orga | [VERIFIED] |
-| 12 | ECB — Five Things | ecb.europa.eu/ecb-and-you | [VERIFIED] |
-| 13 | BoE — Quantitative Easing | bankofengland.co.uk/monetary-policy/quantitative-easing | [VERIFIED] |
-| 14 | BoE — MPC | bankofengland.co.uk/about/people/monetary-policy-committee | [VERIFIED] |
-| 15 | BoE — Market Operations Guide | bankofengland.co.uk/markets/bank-of-england-market-operations-guide | [VERIFIED] |
-| 16 | BoE — Balance Sheet Governance | bankofengland.co.uk/about/governance-and-funding | [VERIFIED] |
-| 17 | IMF — How the IMF Supports | imf.org/en/about/how-the-imf-supports-the-global-economy | [VERIFIED] |
-| 18 | IMF — Lending Factsheet | imf.org/en/about/factsheets/imf-lending | [VERIFIED] |
-| 19 | IMF — Articles of Agreement | imf.org/external/pubs/ft/aa/ | [VERIFIED] |
-| 20 | IMF — Financial Organization | imf.org/external/pubs/ft/pam/pam45 | [VERIFIED] |
-| 21 | World Bank — WB and IMF | worldbank.org/en/about/history | [VERIFIED] |
-| 22 | World Bank — How We Work | worldbank.org/en/about/annual-report-2024 | [VERIFIED] |
-| 23 | BIS — Lending Operations | bis.org/publ/qtrpdf/r_qt2606b.pdf | [VERIFIED] |
-| 24 | Bank of Canada — Monetary Policy | bis.org/publ/mc_compendium.pdf | [VERIFIED] |
-| 25 | BoE — CCBS Handbook | bankofengland.co.uk/monetary-operations.pdf | [VERIFIED] |
-| 26 | ECB — Eurosystem Instruments | ecb.europa.eu/mopo/implement | [VERIFIED] |
-| 27 | SNB — Implementation | snb.ch/en/the-snb/mandates-goals | [VERIFIED] |
-| 28 | RBA — How RBA Implements | rba.gov.au/education/resources/explainers | [VERIFIED] |
-| 29 | ECB — Voting Rotation | ecb.europa.eu/ecb-and-you/explainers | [VERIFIED] |
+| 1 | Federal Reserve â€” How is the Fed structured? | federalreserve.gov/faqs/about_12593.htm | [VERIFIED] |
+| 2 | Federal Reserve History â€” Fed Structure | federalreservehistory.org/essays/fed-structure | [VERIFIED] |
+| 3 | Federal Reserve â€” Monetary Policy Goals | federalreserve.gov/monetarypolicy | [VERIFIED] |
+| 4 | Federal Reserve â€” FOMC | federalreserve.gov/monetarypolicy/fomc.htm | [VERIFIED] |
+| 5 | Federal Reserve â€” Open Market Operations | federalreserve.gov/monetarypolicy/openmarket.htm | [VERIFIED] |
+| 6 | St. Louis Fed â€” How the Fed Implements | stlouisfed.org/in-plain-english | [VERIFIED] |
+| 7 | BIS â€” Markets Committee Compendium | bis.org/publ/mc_compendium.pdf | [VERIFIED] |
+| 8 | BIS â€” Basel Process | bis.org/about/basel_process.htm | [VERIFIED] |
+| 9 | BIS â€” Basel III | bis.org/bcbs/basel3.htm | [VERIFIED] |
+| 10 | ECB â€” Governing Council | ecb.europa.eu/ecb/decisions/govc | [VERIFIED] |
+| 11 | ECB â€” Organisation | ecb.europa.eu/ecb/orga | [VERIFIED] |
+| 12 | ECB â€” Five Things | ecb.europa.eu/ecb-and-you | [VERIFIED] |
+| 13 | BoE â€” Quantitative Easing | bankofengland.co.uk/monetary-policy/quantitative-easing | [VERIFIED] |
+| 14 | BoE â€” MPC | bankofengland.co.uk/about/people/monetary-policy-committee | [VERIFIED] |
+| 15 | BoE â€” Market Operations Guide | bankofengland.co.uk/markets/bank-of-england-market-operations-guide | [VERIFIED] |
+| 16 | BoE â€” Balance Sheet Governance | bankofengland.co.uk/about/governance-and-funding | [VERIFIED] |
+| 17 | IMF â€” How the IMF Supports | imf.org/en/about/how-the-imf-supports-the-global-economy | [VERIFIED] |
+| 18 | IMF â€” Lending Factsheet | imf.org/en/about/factsheets/imf-lending | [VERIFIED] |
+| 19 | IMF â€” Articles of Agreement | imf.org/external/pubs/ft/aa/ | [VERIFIED] |
+| 20 | IMF â€” Financial Organization | imf.org/external/pubs/ft/pam/pam45 | [VERIFIED] |
+| 21 | World Bank â€” WB and IMF | worldbank.org/en/about/history | [VERIFIED] |
+| 22 | World Bank â€” How We Work | worldbank.org/en/about/annual-report-2024 | [VERIFIED] |
+| 23 | BIS â€” Lending Operations | bis.org/publ/qtrpdf/r_qt2606b.pdf | [VERIFIED] |
+| 24 | Bank of Canada â€” Monetary Policy | bis.org/publ/mc_compendium.pdf | [VERIFIED] |
+| 25 | BoE â€” CCBS Handbook | bankofengland.co.uk/monetary-operations.pdf | [VERIFIED] |
+| 26 | ECB â€” Eurosystem Instruments | ecb.europa.eu/mopo/implement | [VERIFIED] |
+| 27 | SNB â€” Implementation | snb.ch/en/the-snb/mandates-goals | [VERIFIED] |
+| 28 | RBA â€” How RBA Implements | rba.gov.au/education/resources/explainers | [VERIFIED] |
+| 29 | ECB â€” Voting Rotation | ecb.europa.eu/ecb-and-you/explainers | [VERIFIED] |
 
 ---
 
 ## Part 1: THE FEDERAL RESERVE SYSTEM
 
-### 1.1 Structure — Three Key Entities
+### 1.1 Structure â€” Three Key Entities
 
 The Federal Reserve System (est. 1913) has three main entities: [Source 1, 2]
 
@@ -58,7 +58,7 @@ The Federal Reserve System (est. 1913) has three main entities: [Source 1, 2]
 - **Functions:** Provides general guidance, oversees 12 Reserve Banks, sets discount rate and reserve requirements, supervises/regulates bank holding companies and member banks
 - Does NOT receive funding through the congressional budget process
 
-> "Independent means that it does not receive its funding through the congressional budget and appropriations process, and its leadership does not change when a new U.S. president takes office." — Source 2
+> "Independent means that it does not receive its funding through the congressional budget and appropriations process, and its leadership does not change when a new U.S. president takes office." â€” Source 2
 
 **Key point:** Decisions by the Board and FOMC do NOT require approval by the President or anyone in the executive or legislative branches. [Source 2]
 
@@ -105,7 +105,7 @@ By law, the Fed achieves: [Source 3]
 
 ### 1.3 How Monetary Policy Works
 
-The FOMC changes the **target range for the federal funds rate** — overnight interbank lending rate. [Source 3]
+The FOMC changes the **target range for the federal funds rate** â€” overnight interbank lending rate. [Source 3]
 
 **Transmission chain:**
 
@@ -123,7 +123,7 @@ FOMC target change
 
 | Tool | Role | Effect |
 |------|------|--------|
-| IORB | Primary administered rate | Floor — banks won't lend below it |
+| IORB | Primary administered rate | Floor â€” banks won't lend below it |
 | ON RRP | Supplementary floor | Non-bank floor |
 | Discount Rate | Ceiling | Banks won't borrow above it |
 
@@ -151,7 +151,7 @@ Fed buys bonds -> investors receive new reserves -> bond prices rise -> yields f
 -> investors seek alternatives -> corporate bond yields fall, equity prices rise
 `
 
-> "These market reactions helped ease overall financial market conditions and supported growth." — Source 3
+> "These market reactions helped ease overall financial market conditions and supported growth." â€” Source 3
 
 **QT:** Since 2022, Fed reduces holdings by not reinvesting maturing principal payments. [Source 3]
 
@@ -166,7 +166,7 @@ Fed buys bonds -> investors receive new reserves -> bond prices rise -> yields f
 | Supervision | Examines bank holding companies for safety/soundness |
 | Fiscal agent | Manages Treasury accounts, issues/redeems securities |
 
-When the Fed buys bonds, it credits banks' reserve accounts — creating new money. When it sells, it debits them. [Source 1, 3]
+When the Fed buys bonds, it credits banks' reserve accounts â€” creating new money. When it sells, it debits them. [Source 1, 3]
 
 ---
 
@@ -223,7 +223,7 @@ MRO rate = ceiling, deposit rate = floor. [Source 26]
 ### 3.1 Structure
 
 - **Court of Directors:** Governing body, oversees operations
-- **Monetary Policy Committee (MPC):** 9 members — Governor, 3 Deputy Governors, Chief Economist, 4 external members appointed by Chancellor
+- **Monetary Policy Committee (MPC):** 9 members â€” Governor, 3 Deputy Governors, Chief Economist, 4 external members appointed by Chancellor
 - **Financial Policy Committee (FPC):** Financial stability mandate
 - **Prudential Regulation Authority (PRA):** Banking supervision
 
@@ -240,7 +240,7 @@ HM Treasury representative sits with MPC (no vote). [Source 14]
 
 **QE (2009-2021):** Purchased gilts and corporate bonds, financed by new reserves.
 
-> "The money we used to buy bonds when we were doing QE did not come from government taxation or borrowing. Instead, we can create money digitally in the form of 'central bank reserves.'" — Source 13
+> "The money we used to buy bonds when we were doing QE did not come from government taxation or borrowing. Instead, we can create money digitally in the form of 'central bank reserves.'" â€” Source 13
 
 **QT:** Since Feb 2022, ceasing reinvestment; since Sept 2022, active sales.
 
@@ -259,7 +259,7 @@ HM Treasury representative sits with MPC (no vote). [Source 14]
 
 ---
 
-## Part 4: OPEN MARKET OPERATIONS — UNIVERSAL MECHANICS
+## Part 4: OPEN MARKET OPERATIONS â€” UNIVERSAL MECHANICS
 
 ### 4.1 What Are OMOs?
 
@@ -322,7 +322,7 @@ Floor: Deposit facility rate (banks deposit at central bank)
 | RBI | 4% of NDTL |
 | SNB | 0% |
 
-### 4.6 QE Mechanics — Universal
+### 4.6 QE Mechanics â€” Universal
 
 `
 Central bank creates digital reserves (new money)
@@ -366,7 +366,7 @@ Agreements reached at Basel are NOT binding until implemented nationally through
 - **Purpose:** Global standard for prudential regulation
 - **28 jurisdictions** represented [Source 8, 9]
 
-### 5.3 Basel Framework — 14 Standards
+### 5.3 Basel Framework â€” 14 Standards
 
 | Acronym | Standard | Purpose |
 |---------|----------|---------|
@@ -381,11 +381,11 @@ Agreements reached at Basel are NOT binding until implemented nationally through
 | NSF | Net Stable Funding Ratio | Medium-term funding stability |
 | LEX | Large exposures | Concentration limits |
 | MGN | Margin requirements | Derivatives margin rules |
-| SRP | Supervisory review | Pillar 2 — supervisor oversight |
-| DIS | Disclosure requirements | Pillar 3 — market discipline |
+| SRP | Supervisory review | Pillar 2 â€” supervisor oversight |
+| DIS | Disclosure requirements | Pillar 3 â€” market discipline |
 | BCP | Core Principles | Supervisory standards |
 
-### 5.4 Basel III — Post-Crisis Reforms
+### 5.4 Basel III â€” Post-Crisis Reforms
 
 In response to 2007-09 crisis. [Source 9]
 
@@ -433,7 +433,7 @@ Article I purposes: [Source 19]
 (iv) Establish multilateral payments system
 (v) Provide resources for balance of payments difficulties
 
-### 6.3 IMF Funding — Quotas
+### 6.3 IMF Funding â€” Quotas
 
 Each member pays a quota based on relative economic size. Determines:
 - Maximum financial commitment
@@ -443,7 +443,7 @@ Each member pays a quota based on relative economic size. Determines:
 
 25% in reserve assets, 75% in member's own currency. Effective lending capacity ~50% of total quotas. [Source 20]
 
-### 6.4 IMF Lending — Purchase-Repurchase Mechanism
+### 6.4 IMF Lending â€” Purchase-Repurchase Mechanism
 
 1. Country "purchases" reserve assets from IMF
 2. Provides its own currency in exchange
@@ -721,7 +721,7 @@ Rate changes transmit to broader economy
 Economic activity and inflation respond
 `
 
-### 10.3 When Normal Tools Fail — QE and Forward Guidance
+### 10.3 When Normal Tools Fail â€” QE and Forward Guidance
 
 When rates hit the **zero lower bound** (can't go below ~0%):
 
@@ -733,7 +733,7 @@ When rates hit the **zero lower bound** (can't go below ~0%):
 
 **Yield Curve Control (BoJ):** Explicit target for 10-year JGB yield, buys whatever quantity needed.
 
-### 10.4 The Money Multiplier — Old vs New Theory
+### 10.4 The Money Multiplier â€” Old vs New Theory
 
 **Old theory:**
 `
@@ -756,14 +756,14 @@ Central bank creates reserves (QE)
             -> Lending depends on credit demand, risk appetite, regulation
 `
 
-**Implication:** Central banks no longer control money supply through reserve creation. They control the *price* of reserves. The money supply is endogenous — created by commercial bank lending, not central bank reserve creation.
+**Implication:** Central banks no longer control money supply through reserve creation. They control the *price* of reserves. The money supply is endogenous â€” created by commercial bank lending, not central bank reserve creation.
 
 ---
 
 ## Verdict
 
 **Verification level:** FULLY VERIFIED
-**Confidence:** HIGH — All claims sourced from primary institutional sources
+**Confidence:** HIGH â€” All claims sourced from primary institutional sources
 
 The central banking system is a hierarchical, networked structure:
 
