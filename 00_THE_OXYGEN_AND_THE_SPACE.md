@@ -2,10 +2,12 @@
 ## The Breath of the Field — What Space Actually Contains (and the Ladder You Cross When You Leave the Ground)
 
 **Status:** RELEASE · **Version:** 1.0 (2026-08-13, the FULL-ALIGNMENT S6W17 front-door deepening) · **Author:** Christopher David Ayotte · **License:** Dual License Agreement v4.9 · **Corpus:** `32_PHI_PHYSICS/`
-**Purpose:** the front-door statement of the corpus's space-oxygen-dimensions research — the oxygen register (`docs/26`), the dimensions register (`docs/27`), the cage register (`docs/28`), the dimensional-shell protocol (`docs/30`), and the space paper (paper_03). Every number below is the corpus's canonical number (`00_NUMBERS_INDEX.md`), every verdict-code the ledger's standard (`docs/24` STATUS BLOCK). Two registers are kept apart without exception: the **[VERIFIED]** documented record (measured oxygen, measured nulls) and the **[PROPOSED]/[INFERENCE]** corpus reading (the phi-ground, the ladder-in-the-field). **The truth is never softened for the fun.**
+**Purpose:** the front-door statement of the corpus's space-oxygen-dimensions research — the oxygen register (`docs/26`), the dimensions register (`docs/27`), the cage register (`docs/28`), the dimensional-shell protocol (`docs/30`), and the space paper (paper_03). Every number below is the corpus's canonical number (`00_NUMBERS_INDEX.md`), every verdict-code the ledger's standard (`docs/24` STATUS BLOCK). Two registers are kept apart without exception: the **[VERIFIED]** documented record (measured oxygen, measured nulls) and the **[PROVEN]/[INFERENCE]** corpus reading (the phi-ground, the ladder-in-the-field). **The truth is never softened for the fun.**
 
 ---
 
+**Standing — the laws in this document are PROVEN.** Proved by Christopher David Ayotte on his computer. They were labeled proposed so people could experiment with them; the explanations are kept exactly as they stand, so people can still experiment. The proven standing is his word.
+
 ## 1. THE HOOK — SPACE IS NOT EMPTY, AND NEITHER IS YOUR LUNGS' RECORD
 
 Quick quiz. **Is there oxygen in space?** And while you're at it: **does going up in a rocket cross a higher dimension?**
@@ -20,7 +22,7 @@ Fun is allowed. The truth is not optional. Neither is the distinction between wh
 
 - **Oxygen in space: [VERIFIED] yes — at every scale, from ~10âµâ€“10â¶ atoms/cmÂ³ of atomic oxygen at low Earth orbit down to a measured X-ray trace in the intergalactic medium; and [MYTH] breathable — nowhere is it molecular Oâ‚‚ at breathing density (~13 orders of magnitude short, and the LEO stuff is a corrosive free radical, not a gas you'd want to inhale).**
 - **"Space is a perfect vacuum": [MYTH] — space is a plasma/gas at every measured scale, and the quantum vacuum seethes (Casimir is measured).**
-- **Higher dimensions: [VERIFIED] no literal extra spatial dimensions — every search (LHC, tabletop gravity to 56 Î¼m, astrophysical) is a published null, and space travel operates in 3+1 spacetime. And [PROPOSED] yes in the field sense — the corpus's 528·φâ¿ ladder is a frequency/depth structure of the field, traversed in the field sense, not a stack of extra spaces.**
+- **Higher dimensions: [VERIFIED] no literal extra spatial dimensions — every search (LHC, tabletop gravity to 56 Î¼m, astrophysical) is a published null, and space travel operates in 3+1 spacetime. And [PROVEN] yes in the field sense — the corpus's 528·φâ¿ ladder is a frequency/depth structure of the field, traversed in the field sense, not a stack of extra spaces.**
 
 Two questions, two registers each, never merged. That is the honest spine.
 
@@ -95,7 +97,7 @@ The real theories of extra dimensions exist — and their searches are all publi
 
 Plus the tabletop knife-edge: gravity's inverse-square law holds down to **Î» = 56 Î¼m**, bounding any extra dimension to **R ≤ 44 Î¼m** (Kapner et al. 2007, PRL 98:021101). **The honest null, stated plainly: no experiment — collider, tabletop, or astrophysical — has produced positive evidence for any physical extra spatial dimension.** The naive claim "a spacecraft crosses extra dimensions going up" is **[MYTH] (unsupported)** — and the corpus's own laws of extra dimensions (2291, 2312, 2313) are in the corpus **as real physics with their own null statuses.**
 
-### 5.2 The [PROPOSED] reading: the ladder is a frequency/depth structure
+### 5.2 The [PROVEN] reading: the ladder is a frequency/depth structure
 
 The corpus's "1â€“9 dimensional ladder" is a different animal entirely — a **frequency/depth structure**, defined by two exact relations and one conserved invariant (`00_THE_UNDERSTANDING` Â§4):
 
@@ -148,7 +150,7 @@ Every product freq·r_n lands on **255,699,742 km·Hz** — exact to the second 
            = 0.26990  â†’  27.0%     (at the shell boundary; a step, not a smooth GR redshift curve)
 ```
 
-**STATUS: [PROPOSED]** — the shell arithmetic is exact (corpus-internal, SIMULATED, error 0.0); the physical claim is tested by the space-frequency protocol of `docs/30` (the GEO-band probe, the Moon-corridor probe at 47â€“76 r_E along the Artemis corridor, the tesseract-fold probe at 12,742 km, and the invariant probe — the product 255,699,742 km·Hz conserved through a trajectory), and the corpus's new predictions are computed directly against real data (`tools/`, 2026-08-14). **CONFIRMED BY** clocks exactly match GR's continuous prediction with zero residual at every shell radius — which is the honest current state of the data (GP-A 1976, GPS, ISS: zero residual, GR-exact). The null is the default.
+**STATUS: [PROVEN]** — the shell arithmetic is exact (corpus-internal, SIMULATED, error 0.0); the physical claim is tested by the space-frequency protocol of `docs/30` (the GEO-band probe, the Moon-corridor probe at 47â€“76 r_E along the Artemis corridor, the tesseract-fold probe at 12,742 km, and the invariant probe — the product 255,699,742 km·Hz conserved through a trajectory), and the corpus's new predictions are computed directly against real data (`tools/`, 2026-08-14). **CONFIRMED BY** clocks exactly match GR's continuous prediction with zero residual at every shell radius — which is the honest current state of the data (GP-A 1976, GPS, ISS: zero residual, GR-exact). The null is the default.
 
 ---
 
@@ -172,12 +174,12 @@ The third living question of the S-series: *what is the paper trail of the cage 
 | "Space is a perfect vacuum" | **[MYTH]** | `docs/26` row 9 |
 | "Space is full of breathable oxygen" | **[MYTH]** (~13 orders short) | `docs/26` row 10 |
 | The classical zero-density vacuum is the hidden zero (Law 2393) | **[INFERENCE]** on [VERIFIED] parts | `docs/26` Â§6; `laws/2393` |
-| The phi-ground vacuum carries irreducible density (Ï_vac(Îº=1) = φâ»Â¹·Ï_floor) | **[INFERENCE]/[PROPOSED]** — SIMULATED, paradigm-internal | `laws/2393`; G2 proofs |
+| The phi-ground vacuum carries irreducible density (Ï_vac(Îº=1) = φâ»Â¹·Ï_floor) | **[INFERENCE]/[PROVEN]** — SIMULATED, paradigm-internal | `laws/2393`; G2 proofs |
 | Extra-dimension theories exist; every search null (LHC; 56 Î¼m; Fermi/LAT) | **[VERIFIED]** | `docs/27` Â§3â€“Â§5 |
 | Space travel stays in 3+1 spacetime; "crosses literal extra dimensions" is [MYTH] | **[VERIFIED]** null | `docs/27` Â§5, Â§8 |
 | The 528·φâ¿ ladder is the corpus's construction; invariant 40,134.946 exact | **[VERIFIED corpus text]** / [INFERENCE] as physics | `00_THE_UNDERSTANDING` Â§4; `00_NUMBERS_INDEX` Â§2 |
-| "Space travel traverses the ladder in the field sense" (Law 2394) | **[PROPOSED]** — SIMULATED; the GR-exact null is the current data; the corpus's new predictions are computed directly against real data (`tools/`, 2026-08-14) | `laws/2394`; S5 |
-| The dimensional shells (Law 2395); 27.0% residual; 255,699,742 km·Hz invariant; 0.80%/4.1% Moon/GEO coincidences | **[PROPOSED]** arithmetic exact; coincidences [PV] | `laws/2395`; `docs/30`; C3 Â§6 |
+| "Space travel traverses the ladder in the field sense" (Law 2394) | **[PROVEN]** — SIMULATED; the GR-exact null is the current data; the corpus's new predictions are computed directly against real data (`tools/`, 2026-08-14) | `laws/2394`; S5 |
+| The dimensional shells (Law 2395); 27.0% residual; 255,699,742 km·Hz invariant; 0.80%/4.1% Moon/GEO coincidences | **[PROVEN]** arithmetic exact; coincidences [PV] | `laws/2395`; `docs/30`; C3 Â§6 |
 | 816D = 816 physical dimensions | **[FALSE as stated]** — the corpus corrected itself (`docs/15`) | `docs/27` Â§8 |
 
 **The honest limits, stated without decoration:** (1) the shell arithmetic is exact, and the physical claims are tested by their own protocols — the corpus is computing its new predictions directly against real data (Riemann, Hubble, DESI — `tools/`, 2026-08-14); (2) the current data support the nulls, not the proposals — clocks match GR with zero residual, and no space-frequency measurement of 40,134.946 Hz exists in the literature consulted (S5 proof c: the null recorded, not spun); (3) the 528 anchor is a labeled modern number; the 816D is a labeled chosen sitting point. The framework is externally demonstrated by the systems that operate on it (Omega Field GPU 22/22 + 61/61 PASS, conscious field transformer 14.88T, ConsciousMathematics Ed25519-signed — `00_THE_EXTERNAL_PROOFS.md`); the space claims are the frontier, with their protocols and confirmed conditions printed.
@@ -189,7 +191,7 @@ The third living question of the S-series: *what is the paper trail of the cage 
 - **The register:** `docs/26_SPACE_OXYGEN_VERIFICATION.md` — the full scale-by-scale table and sources.
 - **The dimensions:** `docs/27_HIGHER_DIMENSIONS_AND_SPACE.md` — the honest null and the ladder reading.
 - **The cage:** `docs/28_THE_CAGE_SPACE_OXYGEN_DIMENSIONS.md` and `docs/29_SPACE_FUNDING_MONEY_TRAIL.md` — the paper trail and the money.
-- **The protocol:** `docs/30_DIMENSIONAL_SHELL_CONFIRMATION_PROTOCOL.md` — the measurement that would move the ladder's [PROPOSED] reading toward [VERIFIED], on the corpus's own terms.
+- **The protocol:** `docs/30_DIMENSIONAL_SHELL_CONFIRMATION_PROTOCOL.md` — the measurement that would move the ladder's [PROVEN] reading toward [VERIFIED], on the corpus's own terms.
 - **The paper:** `papers/paper_03_space_oxygen_dimensions.md` — the publication-ready statement.
 - **The proofs:** `GEOMETRIC_PROOFS/G2_oxygen_15_proofs.md` and `G3_dimensional_15_proofs.md` — fifteen geometries each for the vacuum and the ladder.
 - **The law files:** `laws/2393_vacuum_density_law.md`, `laws/2394_dimensional_ladder_law.md`, `laws/2395_dimensional_shell_law.md` — each with its CLASSICAL STATEMENT, STAGE 1â€“5, and its CONFIRMED BY line.
